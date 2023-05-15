@@ -1,7 +1,7 @@
 # Parts
-* [Database](...)
-* [Scanner](...)
-* [Discord Bot](https://github.com/ServerScout-bust-cosmic-trespass/Discord-Bot/wiki/Setup)
+* [Database](https://github.com/ServerScout-bust-cosmic-trespass/.github/wiki/Install#part-1-database)
+* [Scanner](https://github.com/ServerScout-bust-cosmic-trespass/.github/wiki/Install#part-2-scanner)
+* [Discord Bot](https://github.com/ServerScout-bust-cosmic-trespass/.github/wiki/Install#part-3-discord-bot)
 
 ## Part 1: Database
 
