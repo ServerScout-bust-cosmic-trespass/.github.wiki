@@ -15,6 +15,6 @@ Otherwise, setup your db to have a cluster named `MCSS` and a collection named `
 
 TBD
 
-### Part 3: Discord Bot
+## Part 3: Discord Bot
 
 Use the following guide: [here](https://github.com/ServerScout-bust-cosmic-trespass/Discord-Bot/wiki/Setup)
